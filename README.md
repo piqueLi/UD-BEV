@@ -2,7 +2,7 @@
 
 ## Submitted to IEEE Internet of Things Journal (IoT-J)
 
-> ⚠️ **The code will be released soon. **
+> ⚠️ The code will be released soon. 
 
 ---
 
